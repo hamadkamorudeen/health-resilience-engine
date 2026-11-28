@@ -20,7 +20,7 @@ Health systems must serve more patients while using fewer resources. Which of 32
 | 8 · Method | Every formula, assumption and null result |
 
 ## Headline findings (this dataset)
-- ICU occupancy returned to baseline by **2023 Q3**, but ED 4-hour performance is still about **9.6 points** below pre-pandemic and **all 32 countries** remain over 5 points short.
+- ICU occupancy returned to baseline by **2023 Q2**, but ED 4-hour performance is still about **9.6 points** below pre-pandemic and **all 32 countries** remain over 5 points short.
 - ED performance bottomed in **2022 Q3 (64.6%)**, after the acute phase. Elective waits peaked at **17.1 weeks in 2021 Q1**.
 - Within a region, ED 4-hour performance falls about **1 point per 1-point rise in burnout** (within-region R² 0.57).
 - Closing within-country length-of-stay and readmission gaps could free about **4.9% of occupied bed-days** (full gap), about 190 M bed-days a year; the app lets you choose how much to capture.
