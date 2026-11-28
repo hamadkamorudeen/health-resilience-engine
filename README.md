@@ -1,4 +1,7 @@
 # Health System Resilience Engine
+**Team 275 · [Team Pulse] · Oloyede Abiola  ·  Adamu Nasiru Jamai  ·  Hamad Kamorudeen**
+
+**Live app:** https://health-resilience-engine-m9slebzvgvrvvxfra26ibb.streamlit.app/
 
 **10Alytics Global Hackathon 2026 · Track 1: Health · SDG 12 (Responsible Consumption and Production)**
 
