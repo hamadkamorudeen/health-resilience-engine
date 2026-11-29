@@ -50,7 +50,7 @@ pipeline.py       indices, waste estimate, workforce model, headlines
 analysis.ipynb    executed notebook (EDA, models, charts)
 data/             the five source CSVs
 outputs/          processed CSVs (country indices, region capacity estimates, time series)
-docs/             pitch deck (PowerPoint)
+docs/             pitch deck (PDF and PowerPoint)
 ```
 
 ## Limits
