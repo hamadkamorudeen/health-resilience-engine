@@ -3,7 +3,7 @@
 
 **Live app:** https://health-resilience-engine-m9slebzvgvrvvxfra26ibb.streamlit.app/
 
-**Pitch deck:** [docs/Health_Resilience_Engine_Deck.pptx](docs/Health_Resilience_Engine_Deck.pptx)
+**Pitch deck:** [docs/Health_Resilience_Engine_Deck.pdf](docs/Health_Resilience_Engine_Deck.pdf)
 
 **10Alytics Global Hackathon 2026 · Track 1: Health · SDG 12 (Responsible Consumption and Production)**
 
