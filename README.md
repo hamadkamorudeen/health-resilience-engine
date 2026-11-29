@@ -2,7 +2,8 @@
 **Team 275 · Team Pulse · Oloyede Abiola · Adamu Nasiru Jamai · Hamad Kamorudeen**
 
 **Live app:** https://health-resilience-engine-m9slebzvgvrvvxfra26ibb.streamlit.app/
-**Pitch deck:** [docs/Health_Resilience_Engine_Deck.pdf](docs/Health_Resilience_Engine_Deck.pdf)
+
+**Pitch deck:** [docs/Health_Resilience_Engine_Deck.pdf](docs/Health_Resilience_Engine_Deck.pptx)
 
 **10Alytics Global Hackathon 2026 · Track 1: Health · SDG 12 (Responsible Consumption and Production)**
 
@@ -49,7 +50,7 @@ pipeline.py       indices, waste estimate, workforce model, headlines
 analysis.ipynb    executed notebook (EDA, models, charts)
 data/             the five source CSVs
 outputs/          processed CSVs (country indices, region capacity estimates, time series)
-docs/             pitch deck (PDF and PowerPoint)
+docs/             pitch deck (PowerPoint)
 ```
 
 ## Limits
